@@ -2,6 +2,9 @@
 
 🇷🇺 [Русский](#русский) · 🇬🇧 [English](#english)
 
+![NYM community Node Updater](docs/screenshot.png)
+
+
 > Неофициальный инструмент сообщества. Не связан с Nym Technologies.
 > *Unofficial community tool. Not affiliated with Nym Technologies.*
 
