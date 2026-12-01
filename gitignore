@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Сборка PyInstaller (exe выкладываем в Releases, а не в репозиторий)
+build/
+dist/
+*.spec
+
+# Личные настройки программы: IP серверов, имена пользователей, пути к ключам
+nym_updater.json
+
+# Ключи и секреты — никогда не коммитить
+*.pem
+*.ppk
+id_rsa*
+id_ed25519*
+.env

@@ -28,6 +28,12 @@ def ensure(module: str, pip_name: str | None = None):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
     if not APP.exists():
         sys.exit(f"[ОШИБКА] Не найден {APP.name} — положите build.py рядом с ним.")
     if not ICON.exists():
