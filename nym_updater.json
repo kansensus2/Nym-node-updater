@@ -1,0 +1,14 @@
+{
+  "lang": "ru",
+  "servers": [
+    {
+      "host": "109.199.115.160",
+      "user": "root",
+      "key": ""
+    }
+  ],
+  "service": "nym-node",
+  "binpath": "",
+  "extra": "",
+  "extra_mode": "after"
+}
